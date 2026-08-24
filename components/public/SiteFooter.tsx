@@ -2,24 +2,24 @@ import Link from "next/link";
 import { BrandMark } from "./BrandMark";
 
 const temporaryFooterLinks = [
-  { label: "http://localhost:3000/", href: "/" },
-  { label: "http://localhost:3000/about", href: "/about" },
-  { label: "http://localhost:3000/training", href: "/training" },
-  { label: "http://localhost:3000/results", href: "/results" },
-  { label: "http://localhost:3000/challenges", href: "/challenges" },
-  { label: "http://localhost:3000/deposit", href: "/deposit" },
-  { label: "http://localhost:3000/copy-trading", href: "/copy-trading" },
-  { label: "http://localhost:3000/services", href: "/services" },
-  { label: "http://localhost:3000/terminal", href: "/terminal" },
-  { label: "http://localhost:3000/testimonials", href: "/testimonials" },
-  { label: "http://localhost:3000/contact", href: "/contact" },
-  { label: "http://localhost:3000/faq", href: "/faq" },
-  { label: "http://localhost:3000/privacy", href: "/privacy" },
-  { label: "http://localhost:3000/terms", href: "/terms" },
-  { label: "http://localhost:3000/risk-disclaimer", href: "/risk-disclaimer" },
-  { label: "http://localhost:3000/cookie-policy", href: "/cookie-policy" },
-  { label: "http://localhost:3000/login", href: "/login" },
-  { label: "http://localhost:3000/register", href: "/register" }
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Training", href: "/training" },
+  { label: "Results", href: "/results" },
+  { label: "Challenges", href: "/challenges" },
+  { label: "Deposit", href: "/deposit" },
+  { label: "Copy Trading", href: "/copy-trading" },
+  { label: "Services", href: "/services" },
+  { label: "Terminal", href: "/terminal" },
+  { label: "Testimonials", href: "/testimonials" },
+  { label: "Contact", href: "/contact" },
+  { label: "FAQ", href: "/faq" },
+  { label: "Privacy", href: "/privacy" },
+  { label: "Terms", href: "/terms" },
+  { label: "Risk Disclaimer", href: "/risk-disclaimer" },
+  { label: "Cookie Policy", href: "/cookie-policy" },
+  { label: "Login", href: "/login" },
+  { label: "Register", href: "/register" }
 ];
 
 export function RiskBand() {
